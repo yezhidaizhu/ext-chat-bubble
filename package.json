@@ -1,6 +1,6 @@
 {
-  "name": "bubble-lab-for-chatgpt",
-  "description": "Configurable message bubble skins for ChatGPT.",
+  "name": "bubble-lab",
+  "description": "A signature message bubble skin for ChatGPT and DeepSeek.",
   "private": true,
   "version": "0.1.0",
   "type": "module",

@@ -185,25 +185,12 @@ h1 {
   line-height: 1.5;
 }
 
-.signature-bubble {
-  --fold-surface: #ff9b89;
-  --fold-ink: #20263a;
-  --fold-border: #20263a;
+.skin-preview-bubble {
   position: relative;
   z-index: 0;
   align-self: flex-end;
   max-width: 78%;
   margin: 0 10px 0 0;
-  padding: 13px 18px 14px;
-  border: 1.5px solid var(--fold-border);
-  border-radius: 20px 20px 6px 20px;
-  outline: none;
-  color: var(--fold-ink);
-  background: var(--fold-surface);
-  box-shadow: none;
-  font-size: 13px;
-  font-weight: 560;
-  line-height: 1.65;
 }
 
 footer {
