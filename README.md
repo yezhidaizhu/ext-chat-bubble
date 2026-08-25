@@ -24,6 +24,6 @@ npm run dev
 - `skins/sorbet.ts`：Sorbet 气泡的完整设计
 - `skins/index.ts`：当前启用的皮肤入口
 - `utils/bubble-settings.ts`：启用状态存储
-- `entrypoints/content/`：内容脚本入口、站点适配、气泡标记与皮肤注入
+- `entrypoints/content/`：内容脚本入口、选择器解析与皮肤注入
 - `entrypoints/content/adapters/`：每个聊天网站一个独立适配器
 - `entrypoints/popup/`：配置界面

@@ -1,15 +1,13 @@
 import { ACTIVE_SKIN } from '@/skins';
 import type { BubbleSettings } from '@/utils/bubble-settings';
-import {
-  ENABLED_ATTRIBUTE,
-  enabledSelector,
-  SKIN_STYLE_ID,
-  userBubbleSelector,
-} from './constants';
+import { ENABLED_ATTRIBUTE, enabledSelector, SKIN_STYLE_ID } from './constants';
 import type { ChatSiteAdapter } from './adapters';
-import { markUserBubbles } from './bubble-marker';
 
-export function applySkin(settings: BubbleSettings, adapter: ChatSiteAdapter) {
+export function applySkin(
+  settings: BubbleSettings,
+  adapter: ChatSiteAdapter,
+  bubbleSelector: string,
+) {
   document.documentElement.setAttribute(ENABLED_ATTRIBUTE, String(settings.enabled));
 
   let style = document.getElementById(SKIN_STYLE_ID) as HTMLStyleElement | null;
@@ -21,8 +19,7 @@ export function applySkin(settings: BubbleSettings, adapter: ChatSiteAdapter) {
 
   style.textContent = ACTIVE_SKIN.createContentCss({
     enabledSelector,
-    bubbleSelector: userBubbleSelector,
+    bubbleSelector,
     siteId: adapter.id,
   });
-  markUserBubbles(adapter);
 }
