@@ -1,3 +1,3 @@
-import { SORBET_SKIN } from './sorbet';
+import { LULU_SKIN } from './lulu';
 
-export const ACTIVE_SKIN = SORBET_SKIN;
+export const ACTIVE_SKIN = LULU_SKIN;

@@ -9,6 +9,9 @@ lerna-debug.log*
 
 node_modules
 .output
+output
+tmp
+.playwright-cli
 stats.html
 stats-*.json
 .wxt
